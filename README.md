@@ -96,7 +96,7 @@ Jumlah gerbang ini adalah **asumsi**, karena tidak tercatat di data. Dua gerbang
 |---|---|
 | [`TapOutModel/TapOutModel.alp`](TapOutModel/TapOutModel.alp) | Model utama, terakhir disimpan dengan AnyLogic 8.9.11 |
 | [`Laporan/`](Laporan/) | Laporan lengkap 46 halaman (PDF) |
-| [`Modul Tutorial AnyLogic/`](Modul%20Tutorial%20AnyLogic/) | Modul Word, video 25 menit dengan suara AI, potongan kode, dan contoh model jadi |
+| [`Modul Tutorial AnyLogic/`](Modul%20Tutorial%20AnyLogic/) | Modul Word, dua video 25 menit dengan suara AI (versi biasa, dan versi lengkap dengan penjelasan guna setiap langkah), potongan kode, dan contoh model jadi |
 | [`data/`](data/) | Parameter 6 sel dan 12 distribusi waktu layanan |
 | [`build_anylogic_model.py`](build_anylogic_model.py) | Skrip Python (*standard library*) pembuat `TapOutModel.alp` dari folder `data/` |
 | [`gambar/`](gambar/) | Gambar untuk README ini |
